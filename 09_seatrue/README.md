@@ -82,6 +82,10 @@
 
 ![최우수상 상장](media/award.jpg)
 
+![대회 출품 포스터](media/competition_poster.jpg)
+
+대회에 낸 출품 포스터입니다.
+
 ## 계획
 
 - 실외에서 실물 보드 판정을 확인하고 기준점 녹화와 저항 분배기 실측을 진행합니다.
@@ -99,5 +103,6 @@
 | `media/field_test.jpg` | 현장 시험 사진 |
 | `media/spoofing_alert.jpg` | 스푸핑 경보 시연 화면 |
 | `media/award.jpg` | 최우수상 상장 |
+| `media/competition_poster.jpg` | 대회 출품 포스터 |
 
 Fusion 360 스크립트는 유틸리티 > 애드인 > 스크립트 및 애드인에서 `fusion` 폴더를 추가한 뒤 새 디자인에서 실행합니다.
