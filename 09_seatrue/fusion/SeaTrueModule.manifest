@@ -1,0 +1,10 @@
+{
+	"autodeskProduct": "Fusion360",
+	"type": "script",
+	"author": "Pincers",
+	"description": {
+		"": "SeaTrue dual-antenna module"
+	},
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}
